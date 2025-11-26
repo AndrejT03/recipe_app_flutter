@@ -1,16 +1,16 @@
-# recipe_app
+# Лабораториска вежба 2 - Мобилни информациски системи
 
-Second Lab For MIS
+## Андреј Трајковски 223255
 
-## Getting Started
 
-This project is a starting point for a Flutter application.
+## Почетен екран
+<img src="images/Home Screen.png" alt="Home Screen" width="400" />
 
-A few resources to get you started if this is your first Flutter project:
+## Екран со јадења по категорија
+<img src="images/Category Screen.png" alt="Category Screen" width="400" />
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## Детален приказ на рецепт
+<img src="images/Meal Screen.png" alt="Meal Screen" width="400" />
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Линк до видео од апликацијата
+[Видео - Демо](https://streamable.com/m7hvx9)
